@@ -1,4 +1,4 @@
-const API_URL = window.KRUSHI_API_URL || "http://127.0.0.1:8000";
+const API_URL = window.KRUSHI_API_URL || "https://krushi-mitra-backend1.onrender.com";
 const $ = id => document.getElementById(id);
 const esc = value => String(value ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[ch]));
 
