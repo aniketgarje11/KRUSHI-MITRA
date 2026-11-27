@@ -1,0 +1,212 @@
+{
+  "Pomegranate": {
+    "ph": "6.5-7.5",
+    "water": "medium",
+    "method": "Drip irrigation",
+    "stages": [
+      [
+        "Land Preparation",
+        [
+          "Prepare well-drained soil",
+          "Add suitable organic matter"
+        ]
+      ],
+      [
+        "Vegetative Growth",
+        [
+          "Monitor shoot growth",
+          "Maintain irrigation and nutrition"
+        ]
+      ],
+      [
+        "Flowering",
+        [
+          "Monitor water stress",
+          "Observe pests and diseases"
+        ]
+      ],
+      [
+        "Fruit Development",
+        [
+          "Maintain balanced irrigation",
+          "Monitor fruit development"
+        ]
+      ],
+      [
+        "Harvest",
+        [
+          "Harvest mature fruits carefully",
+          "Record yield and quality"
+        ]
+      ]
+    ]
+  },
+  "Grapes": {
+    "ph": "6.0-7.5",
+    "water": "high",
+    "method": "Drip irrigation",
+    "stages": [
+      [
+        "Land Preparation",
+        [
+          "Prepare well-drained soil",
+          "Plan trellis and irrigation"
+        ]
+      ],
+      [
+        "Vegetative Growth",
+        [
+          "Train vines",
+          "Monitor shoot growth and nutrition"
+        ]
+      ],
+      [
+        "Flowering",
+        [
+          "Monitor flowering and weather",
+          "Check disease symptoms"
+        ]
+      ],
+      [
+        "Berry Development",
+        [
+          "Monitor berries",
+          "Manage irrigation carefully"
+        ]
+      ],
+      [
+        "Harvest",
+        [
+          "Check maturity and quality",
+          "Harvest carefully"
+        ]
+      ]
+    ]
+  },
+  "Onion": {
+    "ph": "6.0-7.5",
+    "water": "medium",
+    "method": "Controlled irrigation",
+    "stages": [
+      [
+        "Land Preparation",
+        [
+          "Prepare fine soil tilth",
+          "Ensure drainage"
+        ]
+      ],
+      [
+        "Vegetative Growth",
+        [
+          "Monitor leaf growth",
+          "Maintain uniform moisture"
+        ]
+      ],
+      [
+        "Bulb Development",
+        [
+          "Monitor bulb formation",
+          "Avoid prolonged water stress"
+        ]
+      ],
+      [
+        "Maturity",
+        [
+          "Observe bulb maturity",
+          "Plan harvest timing"
+        ]
+      ],
+      [
+        "Harvest",
+        [
+          "Harvest mature bulbs",
+          "Dry/cure appropriately"
+        ]
+      ]
+    ]
+  },
+  "Cotton": {
+    "ph": "6.0-8.0",
+    "water": "medium",
+    "method": "Controlled irrigation",
+    "stages": [
+      [
+        "Land Preparation",
+        [
+          "Prepare suitable seedbed",
+          "Check drainage"
+        ]
+      ],
+      [
+        "Vegetative Growth",
+        [
+          "Monitor plant stand",
+          "Check nutrient status"
+        ]
+      ],
+      [
+        "Flowering",
+        [
+          "Monitor flowering and pests",
+          "Manage moisture"
+        ]
+      ],
+      [
+        "Boll Development",
+        [
+          "Monitor boll formation",
+          "Observe pest symptoms"
+        ]
+      ],
+      [
+        "Harvest",
+        [
+          "Harvest mature cotton",
+          "Record yield"
+        ]
+      ]
+    ]
+  },
+  "Tomato": {
+    "ph": "6.0-7.0",
+    "water": "high",
+    "method": "Drip irrigation",
+    "stages": [
+      [
+        "Land Preparation",
+        [
+          "Prepare well-drained bed",
+          "Plan irrigation"
+        ]
+      ],
+      [
+        "Vegetative Growth",
+        [
+          "Monitor plant growth",
+          "Support plants where required"
+        ]
+      ],
+      [
+        "Flowering",
+        [
+          "Monitor flowering",
+          "Check pest/disease symptoms"
+        ]
+      ],
+      [
+        "Fruit Development",
+        [
+          "Maintain consistent moisture",
+          "Monitor fruit quality"
+        ]
+      ],
+      [
+        "Harvest",
+        [
+          "Harvest at suitable maturity",
+          "Record yield and quality"
+        ]
+      ]
+    ]
+  }
+}

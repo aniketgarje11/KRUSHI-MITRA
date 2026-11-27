@@ -1,0 +1,13 @@
+{
+  "farmer_name": "Gaurav Anna",
+  "location": "pimpri chinchwad",
+  "soil_type": "sandy loam",
+  "ph": 7.0,
+  "nitrogen": "medium",
+  "phosphorus": "medium",
+  "potassium": "medium",
+  "water": "medium",
+  "crop": "Cotton",
+  "reference_region": "nashik",
+  "crop_stage": "Boll Development"
+}

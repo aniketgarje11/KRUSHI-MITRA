@@ -1,0 +1,95 @@
+[
+  {
+    "name": "Pomegranate",
+    "ph_min": 6.5,
+    "ph_max": 7.5,
+    "soil_types": [
+      "black soil",
+      "loamy soil",
+      "sandy loam"
+    ],
+    "water": "medium",
+    "n": "medium",
+    "p": "medium",
+    "k": "high",
+    "reference_regions": [
+      "Solapur",
+      "Nashik",
+      "Ahilyanagar"
+    ]
+  },
+  {
+    "name": "Grapes",
+    "ph_min": 6,
+    "ph_max": 7.5,
+    "soil_types": [
+      "black soil",
+      "loamy soil",
+      "sandy loam"
+    ],
+    "water": "high",
+    "n": "medium",
+    "p": "medium",
+    "k": "high",
+    "reference_regions": [
+      "Nashik",
+      "Sangli",
+      "Solapur"
+    ]
+  },
+  {
+    "name": "Onion",
+    "ph_min": 6,
+    "ph_max": 7.5,
+    "soil_types": [
+      "black soil",
+      "loamy soil",
+      "sandy loam"
+    ],
+    "water": "medium",
+    "n": "medium",
+    "p": "medium",
+    "k": "medium",
+    "reference_regions": [
+      "Nashik",
+      "Pune",
+      "Ahmednagar"
+    ]
+  },
+  {
+    "name": "Cotton",
+    "ph_min": 6,
+    "ph_max": 8,
+    "soil_types": [
+      "black soil"
+    ],
+    "water": "medium",
+    "n": "medium",
+    "p": "medium",
+    "k": "medium",
+    "reference_regions": [
+      "Vidarbha",
+      "Marathwada",
+      "Khandesh"
+    ]
+  },
+  {
+    "name": "Tomato",
+    "ph_min": 6,
+    "ph_max": 7,
+    "soil_types": [
+      "loamy soil",
+      "sandy loam",
+      "black soil"
+    ],
+    "water": "high",
+    "n": "high",
+    "p": "medium",
+    "k": "high",
+    "reference_regions": [
+      "Nashik",
+      "Pune",
+      "Satara"
+    ]
+  }
+]
