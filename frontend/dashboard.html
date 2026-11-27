@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KRUSHI MITRA Dashboard</title><link rel="stylesheet" href="css/style.css"></head>
+<body><header class="header"><b>🌾 KRUSHI MITRA</b><nav><a class="active" href="dashboard.html">Dashboard</a><a href="adaptation.html">Adaptation</a><a href="index.html">Home</a></nav></header><main class="container">
+<section class="welcome"><div><small>FARMER DASHBOARD</small><h1>Welcome, <span id="farmerName">Farmer</span> 👋</h1><p>Manage your farm information and get personalized crop guidance.</p></div><button class="outline" onclick="showProfileForm()">Edit Profile</button></section>
+<section class="stats"><div><small>📍 Location</small><b id="profileLocation">-</b></div><div><small>🌱 Crop</small><b id="profileCrop">-</b></div><div><small>🧪 Soil pH</small><b id="profilePh">-</b></div><div><small>🌿 Stage</small><b id="profileStage">-</b></div></section>
+
+<section class="card"><div class="section-head"><div><small>FARM PROFILE</small><h2>Your Farm Information</h2></div><span id="profileStatus" class="pill">Not saved</span></div><div id="profileView" class="profile-grid"></div>
+<form id="profileForm" class="hidden" onsubmit="saveProfile(event)"><div class="form-grid">
+<label>Farmer Name<input id="farmer_name" required></label><label>Location<input id="location" placeholder="Ahilyanagar" required></label>
+<label>Soil Type<select id="soil_type"><option>black soil</option><option>loamy soil</option><option>sandy loam</option></select></label><label>Soil pH<input id="ph" type="number" step=".1" min="0" max="14" required></label>
+<label>Nitrogen<select id="nitrogen"><option>low</option><option selected>medium</option><option>high</option></select></label><label>Phosphorus<select id="phosphorus"><option>low</option><option selected>medium</option><option>high</option></select></label>
+<label>Potassium<select id="potassium"><option>low</option><option selected>medium</option><option>high</option></select></label><label>Water<select id="water"><option>low</option><option selected>medium</option><option>high</option></select></label>
+<label>Crop<select id="crop"></select></label><label>Reference Region<input id="reference_region" placeholder="Nashik" required></label>
+<label>Crop Stage<select id="crop_stage" required></select></label></div>
+<div class="actions"><button class="primary">Save Profile</button><button type="button" class="outline" onclick="hideProfileForm()">Cancel</button></div></form></section>
+
+<section class="card"><div class="section-head"><div><small>LIVE CONDITIONS</small><h2>🌦️ Weather & Farm Alerts</h2></div><button class="small" onclick="loadWeather()">Refresh</button></div><div id="weatherLoading">Loading weather...</div><div id="weatherContent" class="hidden">
+<div class="weather-main"><div><span class="muted">📍 <span id="weatherLocation">-</span></span><div id="temperature" class="temperature">--°C</div><b id="condition">-</b></div><div class="weather-details"><div>💧 Humidity<b id="humidity">-</b></div><div>🌧️ Rain<b id="rain">-</b></div><div>💨 Wind<b id="wind">-</b></div></div></div><h3>🚨 Weather Alerts</h3><div id="weatherAlerts"></div><h3>📅 7 Day Forecast</h3><div id="forecast" class="forecast"></div></div></section>
+
+<section class="card"><div class="section-head"><div><small>SOIL TO HARVEST</small><h2>🌿 Crop Stage Tracking</h2></div><button class="small" onclick="loadStage()">Refresh</button></div><div id="stageBox"></div></section>
+
+<section class="card"><div class="section-head"><div><small>KRUSHI MITRA AI</small><h2>🤖 AI Farmer Assistant</h2></div><span class="pill green">Context aware</span></div><div id="aiContext" class="context">Using your saved farm profile.</div><div id="chatMessages" class="chat"><div class="bubble bot">Namaste! Ask me about your crop, soil, irrigation, stage or current conditions.</div></div><div class="chat-input"><input id="question" placeholder="Example: Should I irrigate today?"><button class="primary" onclick="askAI()">Ask</button></div><div id="aiLoading" class="hidden">Thinking...</div></section>
+
+<section class="card"><div class="section-head"><div><small>CROP HEALTH</small><h2>🔬 Crop Disease Detection</h2></div></div><p class="muted">Upload a clear crop/leaf image. This is an AI visual assessment, not a laboratory diagnosis.</p><div class="upload"><input id="diseaseImage" type="file" accept="image/*"><button class="primary" onclick="analyzeDisease()">Analyze Image</button></div><div id="diseaseLoading" class="hidden">Analyzing image...</div><div id="diseaseResult" class="result hidden"></div></section>
+
+<section class="card"><div class="section-head"><div><small>PERSONALIZED ALERTS</small><h2>🔔 My Farm Alerts</h2></div><button class="small" onclick="loadPersonalizedAlerts()">Generate</button></div><div id="personalAlerts"></div></section>
+</main><script src="js/config.js"></script><script src="js/dashboard.js"></script></body></html>
