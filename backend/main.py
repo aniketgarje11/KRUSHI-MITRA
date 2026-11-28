@@ -58,9 +58,22 @@ def init_db():
 
 init_db()
 app = FastAPI(title="KRUSHI MITRA API", version="5.0.0")
-origins = [x.strip() for x in os.getenv("CORS_ORIGINS", "http://localhost:5500,http://127.0.0.1:5500").split(",") if x.strip()]
-app.add_middleware(CORSMiddleware, allow_origins=origins, allow_credentials=False, allow_methods=["GET", "POST", "OPTIONS"], allow_headers=["Content-Type" ])
+origins = list(dict.fromkeys(
+    [x.strip() for x in os.getenv("CORS_ORIGINS", "").split(",") if x.strip()]
+    + [
+        "https://krushi-mitra1.netlify.app",
+        "http://localhost:5500",
+        "http://127.0.0.1:5500"
+    ]
+))
 
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=origins,
+    allow_credentials=False,
+    allow_methods=["GET", "POST", "OPTIONS"],
+    allow_headers=["Content-Type"]
+)
 Level = Literal["low", "medium", "high"]
 Soil = Literal["black soil", "loamy soil", "sandy loam"]
 class Farm(BaseModel):
